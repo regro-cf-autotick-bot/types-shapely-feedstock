@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "2.1.0.20260402"
+  version: "2.1.0.20260603"
 
 package:
   name: types-shapely
@@ -9,7 +9,7 @@ package:
 
 source:
   - url: https://pypi.org/packages/source/t/types-shapely/types_shapely-${{ version }}.tar.gz
-    sha256: 0eb592328170433b4724430a64c309bf07ba69d5d11489d3dba21382d78f5297
+    sha256: 0373ef71caa8c17aff0b810b8155f744ceaeee802f6f1438d09dd1c919612180
 
 build:
   number: 0
